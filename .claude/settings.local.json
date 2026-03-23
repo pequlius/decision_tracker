@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"C:\\\\Users\\\\shmnjn07adm\\\\OneDrive - Södertörn university\\\\dev\\\\claude code\\\\decisiontracker\\\\.claude/agents\")",
+      "Bash(mkdir -p \"C:\\\\Users\\\\shmnjn07adm\\\\OneDrive - Södertörn university\\\\dev\\\\claude code\\\\decisiontracker\\\\.claude/skills/design-decision-tracker/references\")",
+      "Bash(chmod +x \"C:\\\\Users\\\\shmnjn07adm\\\\OneDrive - Södertörn university\\\\dev\\\\claude code\\\\decisiontracker\\\\.git\\\\hooks\\\\post-commit\")"
+    ]
+  }
+}
